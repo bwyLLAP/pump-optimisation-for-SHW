@@ -1,19 +1,30 @@
-Current time (Sydney): 2026-12-05 00:44:26
+Current time (Sydney): 2026-12-05 12:29:06
 
 [1/2] Fetching latest forecast data...
 Accessing AEMO NEMWEB...
 Found 672 files
-Downloading: PUBLIC_PREDISPATCHIS_202612050000_20261204233217.zip
-Successfully fetched 57 records
-  Latest data range: 2026-12-05 00:00:00 ~ 2026-12-06 04:00:00
+Downloading: PUBLIC_PREDISPATCHIS_202612051130_20261205110129.zip
+Successfully fetched 34 records
+  Latest data range: 2026-12-05 11:30:00 ~ 2026-12-06 04:00:00
 
-[2/2] Latest file already covers today's start - skipping historical fetch
+[2/2] Fetching historical forecast data...
+  Need to fill gap: 2026-12-05 00:00:00 ~ 2026-12-05 12:29:06.684302
+Found 672 files on server
+  Earliest: 2026-11-21 12:00:00
+  Latest: 2026-12-05 11:30:00
+  Looking for file to cover: 2026-12-05 00:00:00 ~ 2026-12-05 12:29:06.684302
+Selected: PUBLIC_PREDISPATCHIS_202612042300_20261204223217.zip
+  Target time: 2026-12-04 23:00:00
+  Forecast covers until: ~2026-12-06 15:00:00
+Fetched 59 records from historical file
+  Time range: 2026-12-04 23:00:00 ~ 2026-12-06 04:00:00
 
 Merging data...
+  Combined 59 historical + 34 latest records
 
 ✓ Final data statistics:
-  Historical: 2 records
-  Forecast: 55 records
+  Historical: 25 records
+  Forecast: 32 records
   Total: 57 records (28.5 hours)
   Time range: 2026-12-05 00:00:00 ~ 2026-12-06 04:00:00
 
